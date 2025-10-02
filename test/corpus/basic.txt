@@ -1,0 +1,38 @@
+==================
+Basic field structure
+==================
+
+Title: Beim Fischer
+
+----
+
+Url: https://www.camping-beim-fischer.de
+
+----
+
+---
+
+(document
+  (field
+    (field_name)
+    (field_value))
+  (separator)
+  (field
+    (field_name)
+    (field_value))
+  (separator))
+
+==================
+Empty field
+==================
+
+Title:
+
+----
+
+---
+
+(document
+  (field
+    (field_name))
+  (separator))
